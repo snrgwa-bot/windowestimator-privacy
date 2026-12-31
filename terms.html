@@ -134,7 +134,7 @@
         .footer {
             text-align: center;
             padding: 40px 20px;
-            color: #888;
+            color: #6e6e6e;
             font-size: 0.9rem;
         }
 
@@ -165,8 +165,10 @@
             }
         }
     </style>
+<link rel="stylesheet" href="a11y.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to main content</a>
     <header class="header">
         <div class="header-content">
             <div class="app-icon">💰</div>
@@ -175,7 +177,7 @@
         </div>
     </header>
 
-    <main class="container">
+    <main class="container" id="main" tabindex="-1">
         <div class="card">
             <p class="last-updated">Last updated: January 2025</p>
 
